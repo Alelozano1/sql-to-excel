@@ -1,0 +1,5 @@
+pandas
+openpyxl
+SQLAlchemy
+python-dotenv
+# pymysql   # uncomment for MySQL
